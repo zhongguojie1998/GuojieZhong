@@ -383,6 +383,9 @@ scholar:
   query: "@*"
   group_by: year
   group_order: descending
+  # Within each year, newest first (month/day fields in papers.bib); same-day ties fall back to page order.
+  sort_by: year,month,day,pages
+  order: descending,descending,descending,ascending
 
 # Display different badges withs stats for your publications
 # Customize badge behavior in _layouts/bib.liquid
