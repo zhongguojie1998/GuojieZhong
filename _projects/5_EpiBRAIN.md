@@ -22,4 +22,4 @@ EpiBRAIN reaches average Pearson correlations above 0.80 for chromatin accessibi
     EpiBRAIN architecture. A 524 kb reference DNA sequence passes through convolutional blocks (7x) and transformer blocks (8x) at 128 bp resolution, then convolutional up-sampling (2x) to 32 bp resolution. Cell type embedding heads project the shared sequence embeddings into cell-type-specific chromatin embeddings, and shared chromatin profile heads decode them into ATAC, H3K27ac, H3K27me3, H3K9me3, and RNA coverage tracks for each cell type. Blue shows data and outputs; green shows learned parameters.
 </div>
 
-For details, please check our <a href="https://doi.org/10.64898/2026.02.03.703645">manuscript</a> and <a href="https://github.com/zhongguojie1998/EpiBRAIN">GitHub repository</a>.
+For details, please check our <a href="https://doi.org/10.1016/j.cell.2026.09.008">Cell paper</a> and <a href="https://github.com/zhongguojie1998/EpiBRAIN">GitHub repository</a>.
