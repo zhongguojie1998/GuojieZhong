@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-23'
+  last_updated: '2026-11-30'
 papers:
   BarC1U8AAAAJ:2osOgNQ5qMEC:
     citations: 0
@@ -9,10 +9,6 @@ papers:
     citations: 23
     title: PreMode predicts mode-of-action of missense variants by deep graph representation learning of protein sequence and structural context
     year: '2025'
-  BarC1U8AAAAJ:4OULZ7Gr8RgC:
-    citations: 7
-    title: Single-cell Multiome Analysis of Chromatin State and Transcriptome in the Human Basal Ganglia
-    year: '2026'
   BarC1U8AAAAJ:8k81kl-MbHgC:
     citations: 10
     title: 'Smoother: a unified and modular framework for incorporating structural dependency in spatial omics data'
@@ -22,7 +18,7 @@ papers:
     title: mRNA delivery of a bispecific single‐domain antibody to polarize tumor‐associated macrophages and synergize immunotherapy against liver malignancies
     year: '2021'
   BarC1U8AAAAJ:D03iK_w7-QYC:
-    citations: 3
+    citations: 10
     title: Single-cell analysis of chromatin state and transcriptome in the human basal ganglia
     year: '2026'
   BarC1U8AAAAJ:Se3iqnhoufwC:
@@ -42,7 +38,7 @@ papers:
     title: Statistical models of the genetic etiology of congenital heart disease
     year: '2022'
   BarC1U8AAAAJ:ZHo1McVdvXMC:
-    citations: 14
+    citations: 15
     title: A probabilistic graphical model for estimating selection coefficients of nonsynonymous variants from human population sequence data
     year: '2025'
   BarC1U8AAAAJ:_FxGoFyzp5QC:
@@ -50,7 +46,7 @@ papers:
     title: Representation of missense variants for predicting modes of action
     year: '2022'
   BarC1U8AAAAJ:a0OBvERweLwC:
-    citations: 3
+    citations: 10
     title: Single-cell multimodal atlas reveals regulatory programs in the human brain
     year: '2026'
   BarC1U8AAAAJ:cFHS6HbyZ2cC:
@@ -58,17 +54,13 @@ papers:
     title: A Community Standard Multispecies Cell Atlas of the Basal Ganglia
     year: '2026'
   BarC1U8AAAAJ:d1gkVwhDpl0C:
-    citations: 175
+    citations: 177
     title: Reconstruction of cell spatial organization from single-cell RNA sequencing data based on ligand-receptor mediated self-assembly
     year: '2020'
   BarC1U8AAAAJ:eQOLeE2rZwMC:
     citations: 4
     title: 'AlphaCluster: Coevolutionary driven residue-residue interaction models enable quantifiable clustering analysis of de novo variants to enhance predictions of pathogenicity'
     year: '2022'
-  BarC1U8AAAAJ:fPk4N6BV_jEC:
-    citations: 7
-    title: Single-Cell Atlas of Transcription and Chromatin States Reveals Regulatory Programs in the Human Brain
-    year: '2026'
   BarC1U8AAAAJ:kNdYIx-mwKoC:
     citations: 0
     title: Computational approaches to understand mechanisms of human genetic disorders
@@ -78,7 +70,7 @@ papers:
     title: Toward an integrated framework for a human and mammalian brain cell atlas
     year: '2026'
   BarC1U8AAAAJ:u5HHmVD_uO8C:
-    citations: 1750
+    citations: 1758
     title: Landscape and dynamics of single immune cells in hepatocellular carcinoma
     year: '2019'
   BarC1U8AAAAJ:yD5IFk8b50cC:
